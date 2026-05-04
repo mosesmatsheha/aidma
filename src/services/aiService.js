@@ -5,7 +5,7 @@ const analyzeSentiment = async (text) => {
         console.log("Analyzing sentiment..."),
         "https://api.openai.com/v1/chat/completions",
         {
-            model: "gpt-4o-mini",
+            model: "gpt-5.4-mini",
             messages: [
                 {
                     role: "user",
